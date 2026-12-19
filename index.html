@@ -128,7 +128,7 @@
       const soundBtn = document.getElementById("soundBtn");
 
       const CHALK_WIDTH = 7.5;
-      const ERASE_RADIUS = 18;
+      const ERASE_RADIUS = 34;
       const CHALK_DUST_COLORS = [
         "rgba(246, 244, 236, 0.65)",
         "rgba(238, 235, 224, 0.45)",
@@ -297,8 +297,8 @@
         ctx.save();
         ctx.globalCompositeOperation = "destination-out";
         const gradient = ctx.createRadialGradient(x, y, 0, x, y, ERASE_RADIUS);
-        gradient.addColorStop(0, "rgba(0, 0, 0, 0.85)");
-        gradient.addColorStop(0.65, "rgba(0, 0, 0, 0.45)");
+        gradient.addColorStop(0, "rgba(0, 0, 0, 0.95)");
+        gradient.addColorStop(0.6, "rgba(0, 0, 0, 0.65)");
         gradient.addColorStop(1, "rgba(0, 0, 0, 0)");
         ctx.fillStyle = gradient;
         ctx.beginPath();
